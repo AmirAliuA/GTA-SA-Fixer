@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gtasa-fixer", "gtasa-fixer\gtasa-fixer.csproj", "{C0E1131C-CF7D-4441-877B-2BBB9199FB8B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C0E1131C-CF7D-4441-877B-2BBB9199FB8B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C0E1131C-CF7D-4441-877B-2BBB9199FB8B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C0E1131C-CF7D-4441-877B-2BBB9199FB8B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C0E1131C-CF7D-4441-877B-2BBB9199FB8B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8BC10C12-46F8-4354-A806-BC9C9E47309A}
+	EndGlobalSection
+EndGlobal
