@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("gtasa-fixer")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a393c4db1f877d8fdc39be4e0aa093a5d02457ee")]
 [assembly: System.Reflection.AssemblyProductAttribute("gtasa-fixer")]
 [assembly: System.Reflection.AssemblyTitleAttribute("gtasa-fixer")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

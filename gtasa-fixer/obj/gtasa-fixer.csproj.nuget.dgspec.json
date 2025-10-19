@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "D:\\Development\\gtasa-fixer\\gtasa-fixer\\gtasa-fixer.csproj": {}
+    "D:\\Development\\GTA-SA-Fixer\\gtasa-fixer\\gtasa-fixer.csproj": {}
   },
   "projects": {
-    "D:\\Development\\gtasa-fixer\\gtasa-fixer\\gtasa-fixer.csproj": {
+    "D:\\Development\\GTA-SA-Fixer\\gtasa-fixer\\gtasa-fixer.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "D:\\Development\\gtasa-fixer\\gtasa-fixer\\gtasa-fixer.csproj",
+        "projectUniqueName": "D:\\Development\\GTA-SA-Fixer\\gtasa-fixer\\gtasa-fixer.csproj",
         "projectName": "gtasa-fixer",
-        "projectPath": "D:\\Development\\gtasa-fixer\\gtasa-fixer\\gtasa-fixer.csproj",
+        "projectPath": "D:\\Development\\GTA-SA-Fixer\\gtasa-fixer\\gtasa-fixer.csproj",
         "packagesPath": "C:\\Users\\amira\\.nuget\\packages\\",
-        "outputPath": "D:\\Development\\gtasa-fixer\\gtasa-fixer\\obj\\",
+        "outputPath": "D:\\Development\\GTA-SA-Fixer\\gtasa-fixer\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "D:\\Microsoft Visual Studio\\Shared\\NuGetPackages"

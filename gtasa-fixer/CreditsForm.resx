@@ -1,17 +1,17 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <root>
-  <!-- 
-    Microsoft ResX Schema 
-    
+  <!--
+    Microsoft ResX Schema
+
     Version 2.0
-    
-    The primary goals of this format is to allow a simple XML format 
-    that is mostly human readable. The generation and parsing of the 
-    various data types are done through the TypeConverter classes 
+
+    The primary goals of this format is to allow a simple XML format
+    that is mostly human readable. The generation and parsing of the
+    various data types are done through the TypeConverter classes
     associated with the data types.
-    
+
     Example:
-    
+
     ... ado.net/XML headers & schema ...
     <resheader name="resmimetype">text/microsoft-resx</resheader>
     <resheader name="version">2.0</resheader>
@@ -26,36 +26,36 @@
         <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
         <comment>This is a comment</comment>
     </data>
-                
-    There are any number of "resheader" rows that contain simple 
+
+    There are any number of "resheader" rows that contain simple
     name/value pairs.
-    
-    Each data row contains a name, and value. The row also contains a 
-    type or mimetype. Type corresponds to a .NET class that support 
-    text/value conversion through the TypeConverter architecture. 
-    Classes that don't support this are serialized and stored with the 
+
+    Each data row contains a name, and value. The row also contains a
+    type or mimetype. Type corresponds to a .NET class that support
+    text/value conversion through the TypeConverter architecture.
+    Classes that don't support this are serialized and stored with the
     mimetype set.
-    
-    The mimetype is used for serialized objects, and tells the 
-    ResXResourceReader how to depersist the object. This is currently not 
+
+    The mimetype is used for serialized objects, and tells the
+    ResXResourceReader how to depersist the object. This is currently not
     extensible. For a given mimetype the value must be set accordingly:
-    
-    Note - application/x-microsoft.net.object.binary.base64 is the format 
-    that the ResXResourceWriter will generate, however the reader can 
+
+    Note - application/x-microsoft.net.object.binary.base64 is the format
+    that the ResXResourceWriter will generate, however the reader can
     read any of the formats listed below.
-    
+
     mimetype: application/x-microsoft.net.object.binary.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
             : and then encoded with base64 encoding.
-    
+
     mimetype: application/x-microsoft.net.object.soap.base64
-    value   : The object must be serialized with 
+    value   : The object must be serialized with
             : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
             : and then encoded with base64 encoding.
 
     mimetype: application/x-microsoft.net.object.bytearray.base64
-    value   : The object must be serialized into a byte array 
+    value   : The object must be serialized into a byte array
             : using a System.ComponentModel.TypeConverter
             : and then encoded with base64 encoding.
     -->
@@ -117,4 +117,48 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
+  <data name="label4.Text" xml:space="preserve">
+    <value>Fixes, quality-of-life improvements, stability, and restoring PS2 features.
+
+SilentPatch – Silent
+Widescreen Fix – ThirteenAG
+SkyGfx – The Hero
+GInput – Silent
+Framerate Vigilante – Junior_Djjr
+Open Limit Adjuster – Link2012
+NoDEP – Fabio
+MixSets – Junior_Djjr &amp; others
+CLEO library – Seemann, Deji
+Mod Loader – Link2012
+Project2DFX – ThirteenAG
+Proper Fixes – Junior_Djjr, Jéssica Natália &amp; others
+Animation Fix – MMK_033
+Vehicle Lights Fix – Wesser
+Neons And Shadows Fix – KDST
+Fix MALE01 – Junior_Djjr
+Black Roads Fix – DK
+Grass Color Fix – Junior_Djjr
+LOD Vegetation – Junior_Djjr</value>
+  </data>
+  <data name="label3.Text" xml:space="preserve">
+    <value>Restorations, content, or visual tweaks beyond fixes — still PS2/vanilla-friendly
+
+San Andreas: PS2 Features To PC – Inadequate &amp; various modders
+SA:PS2 Revival – Jericho &amp; various modders
+PS2 Map + Fixes – El Dorado
+San Andreas PS2 Vehicles – The Hero
+Fixed Vehicles V8 – Aztecas_5
+Original Weapons Fix 2.0 – Firefly
+Beta Leftovers Fix – MrFinger
+Pre-lighting Fixes Pack – Various modders
+Map Textures Fix – YOEL_44, Jéssica Natália, DimZet, ernestin1 &amp; others
+Atmosphere Interface Pack – Firefly
+Lighthouse &amp; Pyramid Fix – Junior_Djjr
+Dynamic Tram Signs – Wesser
+SA Optimized Map – Jéssica Natália, Junior_Djjr
+Better Leftovers Fix – Jéssica Natália, Junior_Djjr &amp; others
+Xbox Map Features – Hrod Wolf
+Mugetsuga’s Fixes – Mugetsuga
+Loadscreens 4K Definitive – Jéssica Natália, Junior_Djjr</value>
+  </data>
 </root>
