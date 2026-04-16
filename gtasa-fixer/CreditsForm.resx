@@ -117,48 +117,4 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="label4.Text" xml:space="preserve">
-    <value>Fixes, quality-of-life improvements, stability, and restoring PS2 features.
-
-SilentPatch – Silent
-Widescreen Fix – ThirteenAG
-SkyGfx – The Hero
-GInput – Silent
-Framerate Vigilante – Junior_Djjr
-Open Limit Adjuster – Link2012
-NoDEP – Fabio
-MixSets – Junior_Djjr &amp; others
-CLEO library – Seemann, Deji
-Mod Loader – Link2012
-Project2DFX – ThirteenAG
-Proper Fixes – Junior_Djjr, Jéssica Natália &amp; others
-Animation Fix – MMK_033
-Vehicle Lights Fix – Wesser
-Neons And Shadows Fix – KDST
-Fix MALE01 – Junior_Djjr
-Black Roads Fix – DK
-Grass Color Fix – Junior_Djjr
-LOD Vegetation – Junior_Djjr</value>
-  </data>
-  <data name="label3.Text" xml:space="preserve">
-    <value>Restorations, content, or visual tweaks beyond fixes — still PS2/vanilla-friendly
-
-San Andreas: PS2 Features To PC – Inadequate &amp; various modders
-SA:PS2 Revival – Jericho &amp; various modders
-PS2 Map + Fixes – El Dorado
-San Andreas PS2 Vehicles – The Hero
-Fixed Vehicles V8 – Aztecas_5
-Original Weapons Fix 2.0 – Firefly
-Beta Leftovers Fix – MrFinger
-Pre-lighting Fixes Pack – Various modders
-Map Textures Fix – YOEL_44, Jéssica Natália, DimZet, ernestin1 &amp; others
-Atmosphere Interface Pack – Firefly
-Lighthouse &amp; Pyramid Fix – Junior_Djjr
-Dynamic Tram Signs – Wesser
-SA Optimized Map – Jéssica Natália, Junior_Djjr
-Better Leftovers Fix – Jéssica Natália, Junior_Djjr &amp; others
-Xbox Map Features – Hrod Wolf
-Mugetsuga’s Fixes – Mugetsuga
-Loadscreens 4K Definitive – Jéssica Natália, Junior_Djjr</value>
-  </data>
 </root>

@@ -28,18 +28,14 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CreditsForm));
             creditsGroupBox = new GroupBox();
             label1 = new Label();
             groupBox1 = new GroupBox();
-            groupBox2 = new GroupBox();
-            label3 = new Label();
             groupBox3 = new GroupBox();
             label2 = new Label();
             label4 = new Label();
             creditsGroupBox.SuspendLayout();
             groupBox1.SuspendLayout();
-            groupBox2.SuspendLayout();
             groupBox3.SuspendLayout();
             SuspendLayout();
             // 
@@ -57,37 +53,19 @@
             // 
             label1.Location = new Point(6, 19);
             label1.Name = "label1";
-            label1.Size = new Size(292, 217);
+            label1.Size = new Size(292, 300);
             label1.TabIndex = 0;
-            label1.Text = "Essential libraries providing scripting, plugin, and mod loading functionality.\r\n\r\nCLEO library – Seemann, Deji\r\nMod Loader – Link2012";
+            label1.Text = "Essential libraries providing scripting, plugin, and mod loading functionality.\r\n\r\nCLEO4 – Seemann, Deji\r\nMod Loader – thelink2012\r\nGInput – Silent";
             // 
             // groupBox1
             // 
             groupBox1.Controls.Add(label4);
             groupBox1.Location = new Point(322, 74);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(404, 351);
+            groupBox1.Size = new Size(828, 351);
             groupBox1.TabIndex = 3;
             groupBox1.TabStop = false;
-            groupBox1.Text = "Enhancement Credits";
-            // 
-            // groupBox2
-            // 
-            groupBox2.Controls.Add(label3);
-            groupBox2.Location = new Point(732, 74);
-            groupBox2.Name = "groupBox2";
-            groupBox2.Size = new Size(433, 342);
-            groupBox2.TabIndex = 4;
-            groupBox2.TabStop = false;
-            groupBox2.Text = "Mod Credits";
-            // 
-            // label3
-            // 
-            label3.Location = new Point(6, 19);
-            label3.Name = "label3";
-            label3.Size = new Size(435, 332);
-            label3.TabIndex = 1;
-            label3.Text = resources.GetString("label3.Text");
+            groupBox1.Text = "Current Catalog Credits";
             // 
             // groupBox3
             // 
@@ -109,12 +87,12 @@
             // 
             // label4
             // 
-            label4.AutoSize = true;
+            label4.AutoSize = false;
             label4.Location = new Point(6, 19);
             label4.Name = "label4";
-            label4.Size = new Size(384, 315);
+            label4.Size = new Size(816, 326);
             label4.TabIndex = 0;
-            label4.Text = resources.GetString("label4.Text");
+            label4.Text = "Only mods currently available in this build are listed below.\r\n\r\nSilentPatch – CookiePLMonster\r\nWidescreen Fix – ThirteenAG\r\nSkyGFX – aap\r\nOpen Limit Adjuster – GTAmodding / LINK2012\r\nProject2DFX – ThirteenAG";
             // 
             // CreditsForm
             // 
@@ -122,7 +100,6 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(1162, 437);
             Controls.Add(groupBox3);
-            Controls.Add(groupBox2);
             Controls.Add(groupBox1);
             Controls.Add(creditsGroupBox);
             FormBorderStyle = FormBorderStyle.FixedDialog;
@@ -137,7 +114,6 @@
             creditsGroupBox.ResumeLayout(false);
             groupBox1.ResumeLayout(false);
             groupBox1.PerformLayout();
-            groupBox2.ResumeLayout(false);
             groupBox3.ResumeLayout(false);
             ResumeLayout(false);
         }
@@ -147,8 +123,6 @@
         private GroupBox creditsGroupBox;
         private Label label1;
         private GroupBox groupBox1;
-        private GroupBox groupBox2;
-        private Label label3;
         private GroupBox groupBox3;
         private Label label2;
         private Label label4;

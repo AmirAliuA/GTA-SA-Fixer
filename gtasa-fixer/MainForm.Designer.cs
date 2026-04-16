@@ -98,46 +98,35 @@
             // infoGroupBox
             // 
             infoGroupBox.Controls.Add(infoLabel);
-            infoGroupBox.Location = new Point(12, 27);
+            infoGroupBox.Location = new Point(12, 33);
             infoGroupBox.Name = "infoGroupBox";
-            infoGroupBox.Size = new Size(390, 407);
+            infoGroupBox.Size = new Size(360, 486);
             infoGroupBox.TabIndex = 1;
             infoGroupBox.TabStop = false;
-            infoGroupBox.Text = "Information";
+            infoGroupBox.Text = "Overview";
             // 
             // infoLabel
             // 
-            infoLabel.AutoSize = true;
-            infoLabel.Location = new Point(12, 19);
+            infoLabel.AutoSize = false;
+            infoLabel.Location = new Point(12, 22);
             infoLabel.Name = "infoLabel";
-            infoLabel.Size = new Size(364, 255);
+            infoLabel.Size = new Size(336, 448);
             infoLabel.TabIndex = 4;
-            infoLabel.Text = resources.GetString("infoLabel.Text");
+            infoLabel.Text = "Install essential fixes for GTA San Andreas (2004 PC) quickly and safely.\r\n\r\n1. Select your game folder.\r\n2. Review required and optional mods.\r\n3. Click Install Selected.\r\n\r\nRequired libraries are always installed.";
             // 
             // groupBox2
             // 
-            groupBox2.Controls.Add(checkBox3);
-            groupBox2.Controls.Add(checkBox24);
-            groupBox2.Controls.Add(checkBox25);
-            groupBox2.Controls.Add(checkBox26);
-            groupBox2.Controls.Add(checkBox27);
-            groupBox2.Controls.Add(checkBox28);
-            groupBox2.Controls.Add(checkBox29);
-            groupBox2.Controls.Add(checkBox18);
             groupBox2.Controls.Add(checkBox8);
-            groupBox2.Controls.Add(checkBox7);
-            groupBox2.Controls.Add(checkBox6);
             groupBox2.Controls.Add(checkBox5);
-            groupBox2.Controls.Add(widescreencheckBox);
             groupBox2.Controls.Add(silentPatchcheckBox);
             groupBox2.Controls.Add(cleocheckBox);
             groupBox2.Controls.Add(ewqewqecheckBox);
-            groupBox2.Location = new Point(572, 33);
+            groupBox2.Location = new Point(564, 33);
             groupBox2.Name = "groupBox2";
-            groupBox2.Size = new Size(333, 268);
+            groupBox2.Size = new Size(730, 230);
             groupBox2.TabIndex = 2;
             groupBox2.TabStop = false;
-            groupBox2.Text = "Enhancements";
+            groupBox2.Text = "Optional";
             // 
             // checkBox3
             // 
@@ -148,6 +137,7 @@
             checkBox3.TabIndex = 16;
             checkBox3.Text = "LOD Vegetation";
             checkBox3.UseVisualStyleBackColor = true;
+            checkBox3.Visible = false;
             // 
             // checkBox24
             // 
@@ -158,6 +148,7 @@
             checkBox24.TabIndex = 15;
             checkBox24.Text = "Grass Color Fix";
             checkBox24.UseVisualStyleBackColor = true;
+            checkBox24.Visible = false;
             // 
             // checkBox25
             // 
@@ -168,6 +159,7 @@
             checkBox25.TabIndex = 14;
             checkBox25.Text = "Black Roads Fix";
             checkBox25.UseVisualStyleBackColor = true;
+            checkBox25.Visible = false;
             // 
             // checkBox26
             // 
@@ -178,6 +170,7 @@
             checkBox26.TabIndex = 13;
             checkBox26.Text = "Fix MALE01";
             checkBox26.UseVisualStyleBackColor = true;
+            checkBox26.Visible = false;
             // 
             // checkBox27
             // 
@@ -188,6 +181,7 @@
             checkBox27.TabIndex = 12;
             checkBox27.Text = "Neons And Shadows Fix";
             checkBox27.UseVisualStyleBackColor = true;
+            checkBox27.Visible = false;
             // 
             // checkBox28
             // 
@@ -198,6 +192,7 @@
             checkBox28.TabIndex = 11;
             checkBox28.Text = "Vehicle Lights Fix";
             checkBox28.UseVisualStyleBackColor = true;
+            checkBox28.Visible = false;
             // 
             // checkBox29
             // 
@@ -208,6 +203,7 @@
             checkBox29.TabIndex = 10;
             checkBox29.Text = "Animation Fix";
             checkBox29.UseVisualStyleBackColor = true;
+            checkBox29.Visible = false;
             // 
             // checkBox18
             // 
@@ -218,11 +214,12 @@
             checkBox18.TabIndex = 9;
             checkBox18.Text = "Proper Fixes";
             checkBox18.UseVisualStyleBackColor = true;
+            checkBox18.Visible = false;
             // 
             // checkBox8
             // 
             checkBox8.AutoSize = true;
-            checkBox8.Location = new Point(6, 197);
+            checkBox8.Location = new Point(6, 122);
             checkBox8.Name = "checkBox8";
             checkBox8.Size = new Size(90, 19);
             checkBox8.TabIndex = 8;
@@ -238,6 +235,7 @@
             checkBox7.TabIndex = 7;
             checkBox7.Text = "MixSets";
             checkBox7.UseVisualStyleBackColor = true;
+            checkBox7.Visible = false;
             // 
             // checkBox6
             // 
@@ -248,11 +246,12 @@
             checkBox6.TabIndex = 6;
             checkBox6.Text = "NoDEP";
             checkBox6.UseVisualStyleBackColor = true;
+            checkBox6.Visible = false;
             // 
             // checkBox5
             // 
             checkBox5.AutoSize = true;
-            checkBox5.Location = new Point(6, 122);
+            checkBox5.Location = new Point(6, 97);
             checkBox5.Name = "checkBox5";
             checkBox5.Size = new Size(132, 19);
             checkBox5.TabIndex = 5;
@@ -268,6 +267,7 @@
             widescreencheckBox.TabIndex = 4;
             widescreencheckBox.Text = "Framerate Vigilante";
             widescreencheckBox.UseVisualStyleBackColor = true;
+            widescreencheckBox.Visible = false;
             // 
             // silentPatchcheckBox
             // 
@@ -301,27 +301,13 @@
             // 
             // groupBox3
             // 
-            groupBox3.Controls.Add(checkBox4);
-            groupBox3.Controls.Add(checkBox17);
-            groupBox3.Controls.Add(checkBox20);
-            groupBox3.Controls.Add(checkBox21);
-            groupBox3.Controls.Add(checkBox22);
-            groupBox3.Controls.Add(checkBox23);
-            groupBox3.Controls.Add(checkBox19);
-            groupBox3.Controls.Add(checkBox16);
-            groupBox3.Controls.Add(checkBox15);
-            groupBox3.Controls.Add(checkBox14);
-            groupBox3.Controls.Add(checkBox13);
-            groupBox3.Controls.Add(checkBox12);
-            groupBox3.Controls.Add(checkBox11);
-            groupBox3.Controls.Add(checkBox10);
-            groupBox3.Controls.Add(checkBox9);
             groupBox3.Location = new Point(911, 33);
             groupBox3.Name = "groupBox3";
             groupBox3.Size = new Size(381, 268);
             groupBox3.TabIndex = 3;
             groupBox3.TabStop = false;
             groupBox3.Text = "Mods";
+            groupBox3.Visible = false;
             // 
             // checkBox4
             // 
@@ -478,54 +464,76 @@
             groupBox4.Controls.Add(pathLocateButton);
             groupBox4.Controls.Add(button1);
             groupBox4.Controls.Add(textBox1);
-            groupBox4.Location = new Point(408, 307);
+            groupBox4.Location = new Point(378, 269);
             groupBox4.Name = "groupBox4";
-            groupBox4.Size = new Size(884, 83);
+            groupBox4.Size = new Size(916, 82);
             groupBox4.TabIndex = 4;
             groupBox4.TabStop = false;
             groupBox4.Text = "Game Path";
             // 
             // pathLocateButton
             // 
-            pathLocateButton.Location = new Point(6, 54);
+            pathLocateButton.Location = new Point(806, 22);
             pathLocateButton.Name = "pathLocateButton";
-            pathLocateButton.Size = new Size(872, 23);
+            pathLocateButton.Size = new Size(104, 23);
             pathLocateButton.TabIndex = 7;
-            pathLocateButton.Text = "Autolocate GTA San Andreas";
+            pathLocateButton.Text = "Autolocate";
             pathLocateButton.UseVisualStyleBackColor = true;
             // 
             // button1
             // 
-            button1.Location = new Point(803, 22);
+            button1.Location = new Point(690, 22);
             button1.Name = "button1";
-            button1.Size = new Size(75, 23);
+            button1.Size = new Size(110, 23);
             button1.TabIndex = 6;
-            button1.Text = "...";
+            button1.Text = "Browse...";
             button1.UseVisualStyleBackColor = true;
             // 
             // textBox1
             // 
             textBox1.Location = new Point(6, 22);
             textBox1.Name = "textBox1";
-            textBox1.Size = new Size(791, 23);
+            textBox1.Size = new Size(678, 23);
             textBox1.TabIndex = 5;
             // 
             // label3
             // 
-            label3.AutoSize = true;
-            label3.Location = new Point(408, 393);
+            label3.AutoSize = false;
+            label3.Location = new Point(378, 362);
             label3.Name = "label3";
-            label3.Size = new Size(39, 15);
+            label3.Size = new Size(420, 19);
             label3.TabIndex = 6;
-            label3.Text = "Status";
+            label3.Text = "Status: Ready";
+            label3.TextAlign = ContentAlignment.MiddleLeft;
             // 
+            // progressBar1
+            // 
+            progressBar1 = new ProgressBar();
+            progressBar1.Location = new Point(378, 384);
+            progressBar1.Name = "progressBar1";
+            progressBar1.Size = new Size(650, 18);
+            progressBar1.TabIndex = 7;
+            progressBar1.Minimum = 0;
+            progressBar1.Maximum = 100;
+            progressBar1.Value = 0;
+            // 
+            // cancelButton
+            // 
+            cancelButton = new Button();
+            cancelButton.Location = new Point(1038, 381);
+            cancelButton.Name = "cancelButton";
+            cancelButton.Size = new Size(90, 24);
+            cancelButton.TabIndex = 9;
+            cancelButton.Text = "Cancel";
+            cancelButton.UseVisualStyleBackColor = true;
+            cancelButton.Enabled = false;
             // button3
             // 
-            button3.Location = new Point(408, 411);
+            button3.Location = new Point(1136, 379);
             button3.Name = "button3";
-            button3.Size = new Size(884, 23);
+            button3.Size = new Size(158, 28);
             button3.TabIndex = 8;
-            button3.Text = "Patch";
+            button3.Text = "Install Selected";
             button3.UseVisualStyleBackColor = true;
             // 
             // groupBox1
@@ -533,12 +541,12 @@
             groupBox1.Controls.Add(ginputcheckBox);
             groupBox1.Controls.Add(cleo4checkBox);
             groupBox1.Controls.Add(modloadercheckBox);
-            groupBox1.Location = new Point(408, 33);
+            groupBox1.Location = new Point(378, 33);
             groupBox1.Name = "groupBox1";
-            groupBox1.Size = new Size(158, 268);
+            groupBox1.Size = new Size(180, 230);
             groupBox1.TabIndex = 10;
             groupBox1.TabStop = false;
-            groupBox1.Text = "Must Have Libraries";
+            groupBox1.Text = "Required";
             // 
             // ginputcheckBox
             // 
@@ -549,6 +557,8 @@
             ginputcheckBox.TabIndex = 3;
             ginputcheckBox.Text = "GInput";
             ginputcheckBox.UseVisualStyleBackColor = true;
+            ginputcheckBox.Checked = true;
+            ginputcheckBox.CheckState = CheckState.Checked;
             // 
             // cleo4checkBox
             // 
@@ -559,6 +569,8 @@
             cleo4checkBox.TabIndex = 2;
             cleo4checkBox.Text = "CLEO4";
             cleo4checkBox.UseVisualStyleBackColor = true;
+            cleo4checkBox.Checked = true;
+            cleo4checkBox.CheckState = CheckState.Checked;
             // 
             // modloadercheckBox
             // 
@@ -569,6 +581,8 @@
             modloadercheckBox.TabIndex = 1;
             modloadercheckBox.Text = "Mod Loader";
             modloadercheckBox.UseVisualStyleBackColor = true;
+            modloadercheckBox.Checked = true;
+            modloadercheckBox.CheckState = CheckState.Checked;
             // 
             // creditsToolStripMenuItem
             // 
@@ -581,12 +595,13 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(1306, 444);
+            ClientSize = new Size(1306, 531);
             Controls.Add(groupBox1);
             Controls.Add(button3);
             Controls.Add(label3);
+            Controls.Add(progressBar1);
+            Controls.Add(cancelButton);
             Controls.Add(groupBox4);
-            Controls.Add(groupBox3);
             Controls.Add(groupBox2);
             Controls.Add(infoGroupBox);
             Controls.Add(menuStrip1);
@@ -648,6 +663,8 @@
         private CheckBox ginputcheckBox;
         private CheckBox cleo4checkBox;
         private CheckBox modloadercheckBox;
+        private ProgressBar progressBar1;
+        private Button cancelButton;
         private CheckBox checkBox3;
         private CheckBox checkBox24;
         private CheckBox checkBox25;
